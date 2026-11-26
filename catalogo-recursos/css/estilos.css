@@ -1,0 +1,35 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.barra {
+    background-color: #1d3557;
+}
+
+.btn-principal {
+    background-color: #1d3557;
+    border-color: #1d3557;
+    color: #fff;
+}
+
+.btn-principal:hover,
+.btn-principal:focus {
+    background-color: #14263f;
+    border-color: #14263f;
+    color: #fff;
+}
+
+.titulo {
+    min-width: 220px;
+}
+
+.table td.estrellas {
+    color: #b7791f;
+    white-space: nowrap;
+}
